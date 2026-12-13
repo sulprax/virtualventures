@@ -14,7 +14,18 @@ tags:
 emoji: "🌿"
 pinned: false
 draft: false
-images: []
+images:
+  - src: "/images/blog/woodland-era/woodland-engraving-progress.webp"
+    title: "The woodland begins to take shape"
+    alt: "A stag, fox and oak-leaf website header engraved on natural leather, seen through the amber-tinted laser enclosure."
+    description: "A workshop progress photograph of the first woodland streaming mat, before dyeing and finishing."
+    category: "laser"
+    tags: ["leather", "laser", "woodland-era", "behind-the-scenes"]
+    colours: ["tan", "brown"]
+    shape: "landscape"
+    gallery: true
+    latest: true
+    cover: true
 ---
 
 A filming backdrop could have been a plain mat on a desk. But where would the fun be in that?
@@ -47,7 +58,7 @@ It is a small workshop project that brings together leatherworking, laser engrav
 
 The idea is for this first mat to become the beginning of a series. As the channel reaches future milestones, a new mat can have its own colour, woodland artwork and commemorative details.
 
-The retired mat will be auctioned as a complete filming setup, rather than having its components removed. The standing Virtual Ventures auction policy is 60% for charity and 40% back into the business.
+The retired mat will be auctioned as a complete filming setup, rather than having its components removed. The standing Virtual Ventures auction policy is 60% for charity and 40% back into the business. This split applies only to auctioned items, not ordinary sales.
 
 The website is intended to grow alongside these editions, with previous colour themes remaining available for visitors to choose rather than disappearing when a new one arrives.
 
